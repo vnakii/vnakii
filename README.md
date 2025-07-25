@@ -1,16 +1,13 @@
-## Hi there 👋
+## <a href= "https://astromancer.atabook.org/"><i>Sign ata pls</i> ᯓ★ </a>
+Hey everypony!! My name is <b><i> Vna </i></b> ⊹ ࣪ ˖
 
-<!--
-**vnakii/vnakii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<b>DNI/IWC!!! -13 & 18.</b> (You can int casually but we can't be friends)
 
-Here are some ideas to get you started:
+<a href= "https://vnaki.straw.page/"><img width="250" height="250" alt="2025_07_25_0r4_Kleki" src="https://github.com/user-attachments/assets/c9b797f9-bd0d-4e78-99c8-e24d883e2857" /></a> <--- <i>strawpage</i> ⋆˙⟡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⟡˚࿔ pls c + h freely!!, INT if you wanna BMF, and pls DNC!! <i>(I will find you)</i>
+
+⟡˚࿔ If im in cosplay, ships/related characters can c + h :3 
+
+⟡˚࿔add me on <a href= "938342659423080518"><i>discord<i></a>!! 
+<hr></hr>
