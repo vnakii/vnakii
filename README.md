@@ -9,5 +9,5 @@ Hey everypony!! My name is <b><i> Vna </i></b> ⊹ ࣪ ˖
 
 ⟡˚࿔ If im in cosplay, ships/related characters can c + h :3 
 
-⟡˚࿔add me on <a href= "[938342659423080518](https://discord.com/users/938342659423080518)"><i>discord<i></a>!! 
+⟡˚࿔add me on <a href= "(https://discord.com/users/938342659423080518)"><i>discord<i></a>!! 
 <hr></hr>
